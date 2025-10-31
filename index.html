@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voyageo — Find Your Next Adventure</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#hero" class="brand">Voyag<span>eo</span></a>
+      <nav>
+        <a href="#tours">Tours</a>
+        <a href="#routes">Routes</a>
+        <a href="#map">Map</a>
+        <a href="#get-in-touch" class="btn btn-baby">Book a trip</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <nav class="mobile-menu" id="mnav">
+    <a href="#tours">Tours</a>
+    <a href="#routes">Routes</a>
+    <a href="#map">Map</a>
+    <a href="#get-in-touch" class="btn btn-baby">Book a trip</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Travel & Destinations</p>
+        <h1><span class="stroke">VISIT</span> <span class="grad">NEW ZEALAND</span></h1>
+        <p class="lead">Across our incredible planet you’ll find untamed wilderness, rich culture, and routes crafted by local guides.</p>
+
+        <form class="search reveal" action="#" method="get">
+          <label><span>Destination</span><input type="text" placeholder="e.g., Santorini"></label>
+          <label><span>Check-in</span><input type="date"></label>
+          <label><span>Check-out</span><input type="date"></label>
+          <label><span>Guests</span><input type="number" min="1" value="2"></label>
+          <button class="btn btn-baby" type="submit">Search</button>
+        </form>
+      </div>
+
+      <div class="hero-photo parallax">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1800&auto=format&fit=crop" alt="Turquoise sea with shipwreck">
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR TOURS -->
+  <section id="tours" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="title">Most Popular</h2>
+        <p class="sub">Vibrant journeys with trusted guides</p>
+      </div>
+
+      <div class="cards">
+        <article class="card tour reveal">
+          <div class="thumb parallax">
+            <img src="scotland.jpeg" alt="Scotland">
+          </div>
+          <div class="tour-body">
+            <h3>Trip to Scotland</h3>
+            <p>Misty highlands & castles — 6 days.</p>
+            <div class="meta">
+              <span>From €799</span>
+              <a class="btn btn-soft" href="#get-in-touch">More details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tour reveal">
+          <div class="thumb parallax">
+            <img src="egypt.jpeg" alt="Egypt">
+          </div>
+          <div class="tour-body">
+            <h3>Trip to Egypt</h3>
+            <p>Pyramids, Nile cruise & Red Sea — 8 days.</p>
+            <div class="meta">
+              <span>From €999</span>
+              <a class="btn btn-soft" href="#get-in-touch">More details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tour reveal">
+          <div class="thumb parallax">
+            <img src="greece.jpeg" alt="Greece">
+          </div>
+          <div class="tour-body">
+            <h3>Trip to Greece</h3>
+            <p>Santorini sunsets & blue domes — 5 days.</p>
+            <div class="meta">
+              <span>From €699</span>
+              <a class="btn btn-soft" href="#get-in-touch">More details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tour reveal">
+          <div class="thumb parallax">
+            <img src="iceland.jpeg" alt="Iceland">
+          </div>
+          <div class="tour-body">
+            <h3>Trip to Iceland</h3>
+            <p>Waterfalls & lagoons — 7 days.</p>
+            <div class="meta">
+              <span>From €1190</span>
+              <a class="btn btn-soft" href="#get-in-touch">More details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTE with CONNECTING LINES & PHOTOS -->
+  <section id="routes" class="section soft">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="title">Sample Route — Greek Highlights</h2>
+        <p class="sub">A five-day snapshot with scenic stops</p>
+      </div>
+
+      <div class="route">
+        <svg viewBox="0 0 1000 220" preserveAspectRatio="none" class="route-path">
+          <path d="M20,180 C180,60 340,260 500,120 C660,0 820,220 980,100" />
+        </svg>
+
+        <!-- Waypoints kept inside the box -->
+        <div class="wp reveal" style="left:6%;  top:64%;">
+          <img src="Athens Greece.jpeg" alt="Athens">
+          <p><strong>Day 1</strong><br>Athens & Plaka</p>
+        </div>
+        <div class="wp reveal" style="left:26%; top:24%;">
+          <img src="Santorini Greece.jpeg" alt="Ferry">
+          <p><strong>Day 2</strong><br>Ferry to Santorini</p>
+        </div>
+        <div class="wp reveal" style="left:50%; top:58%;">
+          <img src="crouise.jpeg" alt="Caldera">
+          <p><strong>Day 3</strong><br>Caldera Cruise</p>
+        </div>
+        <div class="wp reveal" style="left:74%; top:18%;">
+          <img src="fira.jpeg" alt="Beaches">
+          <p><strong>Day 4</strong><br>Beaches & Fira</p>
+        </div>
+        <div class="wp reveal" style="left:92%; top:52%;">
+          <img src="return.jpeg" alt="Return">
+          <p><strong>Day 5</strong><br>Return</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section id="map" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="title">Map & Meeting Points</h2>
+        <p class="sub">See where your journey begins</p>
+      </div>
+      <div class="map-embed reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31342.61039473563!2d25.412!3d36.393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1499cb59a7b7c0f5%3A0x2b1bfc0057e1f0b8!2sOia%2C%20Greece!5e0!3m2!1sen!2s!4v0000000000"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBINED CTA + CONTACT -->
+  <section id="get-in-touch" class="section cta-combined">
+    <div class="container combined-grid">
+      <div class="cta-col">
+        <h2 class="title">Are you ready to explore? <br><span class="grad">Contact us</span></h2>
+        <p class="sub">Tell us your dream dates & destination — we’ll tailor the rest.</p>
+
+        <a href="#get-in-touch" class="btn btn-baby">Book a trip</a>
+
+        <ul class="contact-list">
+          <li>✉️ hello@voyageo.com</li>
+          <li>📞 +49 123 456 789</li>
+          <li>📍 Rose St 12, Berlin</li>
+        </ul>
+      </div>
+
+      <form class="form contact-form reveal" action="#" method="post">
+        <div class="field">
+          <input type="text" id="cname" name="name" placeholder=" " required>
+          <label for="cname">Your Name</label>
+        </div>
+        <div class="field">
+          <input type="email" id="cemail" name="email" placeholder=" " required>
+          <label for="cemail">Email Address</label>
+        </div>
+        <div class="field">
+          <select id="ctopic" name="topic" required>
+            <option value="" disabled selected hidden></option>
+            <option>General Question</option>
+            <option>Booking Support</option>
+            <option>Custom Tour</option>
+          </select>
+          <label for="ctopic">Topic</label>
+        </div>
+        <div class="field">
+          <textarea id="cmsg" name="message" rows="4" placeholder=" "></textarea>
+          <label for="cmsg">Your Message</label>
+        </div>
+
+        <button type="submit" class="btn btn-baby full-mobile">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container"><p>© Voyageo Travel. Adventure responsibly.</p></div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    const btn = document.querySelector('.hamburger');
+    const mnav = document.getElementById('mnav');
+    btn.addEventListener('click', () => mnav.classList.toggle('open'));
+
+    // Parallax hover for images
+    document.querySelectorAll('.parallax').forEach(el => {
+      el.addEventListener('mousemove', (e) => {
+        const r = el.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width/2)) / r.width;
+        const dy = (e.clientY - (r.top + r.height/2)) / r.height;
+        el.style.transform = `translate3d(${dx*8}px, ${dy*8}px, 0)`;
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = 'translate3d(0,0,0)';
+      });
+    });
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); }
+      });
+    }, {threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>

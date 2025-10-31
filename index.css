@@ -1,0 +1,191 @@
+/* Vibrant travel vibe — teal & sand; refined buttons & forms */
+:root{
+    --teal:#0b9fab;
+    --teal-light:#36c6d2;
+    --teal-deep:#087c86;
+    --sand:#e8b37d;
+    --ink:#0f2a2c;
+    --muted:#517477;
+    --white:#ffffff;
+    --card:#ffffff;
+  
+    --shadow:0 18px 44px rgba(0,0,0,.18);
+    --radius:18px;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+    color:var(--ink);
+    background:linear-gradient(180deg,#e6fbff 0%, #f7ffff 60%);
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  img{max-width:100%; display:block}
+  .container{width:min(1200px,92%); margin-inline:auto}
+  
+  /* Header */
+  .site-header{
+    position:sticky; top:0; z-index:30;
+    background:linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.75));
+    border-bottom:1px solid rgba(0,0,0,.06); backdrop-filter: blur(8px);
+  }
+  .nav{display:flex; align-items:center; gap:18px; padding:14px 0}
+  .brand{
+    font-family:"Playfair Display",serif; font-weight:700; text-decoration:none;
+    color:var(--ink); font-size:24px; letter-spacing:.05em;
+  }
+  .brand span{color:var(--teal)}
+  nav{margin-left:auto; display:flex; align-items:center; gap:16px}
+  nav a{
+    color:var(--muted); text-decoration:none; font-weight:700; padding:10px 12px; border-radius:999px;
+    transition:all .15s ease; letter-spacing:.02em;
+  }
+  nav a:hover{color:#0b3a3d; background:rgba(11,159,171,.12)}
+  .hamburger{display:none; margin-left:auto; font-size:22px; background:none; border:0; cursor:pointer}
+  
+  /* Mobile menu */
+  .mobile-menu{
+    position:fixed; inset:64px 0 auto 0; background:#fff; border-bottom:1px solid #eee;
+    display:none; flex-direction:column; gap:6px; padding:10px 16px; z-index:25;
+  }
+  .mobile-menu a{padding:10px 12px; border-radius:12px; color:var(--ink); text-decoration:none}
+  .mobile-menu .btn{margin-top:4px}
+  .mobile-menu.open{display:flex}
+  
+  /* Typography extras */
+  .eyebrow{letter-spacing:.25em; text-transform:uppercase; color:var(--teal-deep); font-weight:800; margin:0 0 8px}
+  .stroke{-webkit-text-stroke: 2px var(--teal-deep); color:transparent; letter-spacing:.08em}
+  .grad{background:linear-gradient(90deg,var(--teal),#1bc1ce); -webkit-background-clip:text; color:transparent; letter-spacing:.04em}
+  
+  /* Buttons */
+  .btn{
+    position:relative;
+    display:inline-flex; align-items:center; justify-content:center;
+    border-radius:999px; padding:12px 22px; font-weight:800; text-decoration:none; cursor:pointer;
+    transition:transform .15s ease, box-shadow .2s ease, background .2s ease; border:0;
+  }
+  .btn:hover{transform:translateY(-2px); box-shadow:var(--shadow)}
+  .btn-soft{background:rgba(11,159,171,.12); color:var(--teal-deep)}
+  .btn.full{width:100%}
+  
+  /* Baby-blue main buttons (Search, Book, Send) */
+  .btn-baby{
+    background:linear-gradient(135deg,#8fd9f1,#58c6df);
+    color:#083a43;
+    box-shadow:0 8px 20px rgba(88,198,223,.35);
+  }
+  .btn-baby:hover{box-shadow:0 12px 28px rgba(88,198,223,.45)}
+  
+  /* Hero */
+  .hero{padding:64px 0 26px}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:32px; align-items:center}
+  .hero-copy h1{font-size:56px; line-height:1; margin:0 0 10px; font-weight:900}
+  .lead{color:var(--muted); margin:0 0 18px}
+  .hero-photo img{border-radius:22px; box-shadow:var(--shadow); height:440px; object-fit:cover; width:100%}
+  
+  /* Parallax targets smooth transform */
+  .parallax{transition:transform .15s ease-out}
+  
+  /* Search bar */
+  .search{
+    display:grid; grid-template-columns:2fr repeat(3,1fr) auto; gap:10px;
+    background:#fff; border-radius:14px; padding:12px; box-shadow:var(--shadow);
+  }
+  .search label{display:flex; flex-direction:column; font-size:.9rem; color:#34686b; gap:6px}
+  .search input{border:1px solid #e5f0f1; border-radius:10px; padding:10px 12px; font:inherit}
+  
+  /* Sections */
+  .section{padding:60px 0}
+  .section.soft{background:linear-gradient(180deg,#f6ffff,#fff)}
+  .section-head{margin-bottom:16px}
+  .title{font-size:32px; margin:0; letter-spacing:.04em}
+  .sub{color:var(--muted); margin:6px 0 0}
+  
+  /* Cards */
+  .cards{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
+  .card{background:var(--card); border-radius:18px; overflow:hidden; box-shadow:var(--shadow); transform:translateY(8px); transition:transform .3s ease, box-shadow .3s ease}
+  .card:hover{transform:translateY(0); box-shadow:0 22px 54px rgba(0,0,0,.22)}
+  .tour .thumb{height:170px; overflow:hidden}
+  .tour .thumb img{width:100%; height:100%; object-fit:cover; transform:scale(1.06); transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .tour:hover .thumb img{transform:scale(1.14)}
+  .tour-body{padding:14px}
+  .tour h3{margin:4px 0 6px}
+  .tour p{margin:0 0 10px; color:var(--muted)}
+  .tour .meta{display:flex; align-items:center; justify-content:space-between}
+  .tour .meta span{font-weight:900; color:var(--teal-deep)}
+  
+  /* ROUTE with SVG path + photo waypoints (tighter in-box layout) */
+  .route{
+    position:relative; height:240px; border-radius:18px; background:#ffffff;
+    box-shadow:var(--shadow); overflow:hidden; padding:14px 18px;
+  }
+  .route-path{position:absolute; inset:0; width:100%; height:100%}
+  .route-path path{fill:none; stroke:rgba(11,159,171,.5); stroke-width:6; stroke-linecap:round; stroke-dasharray:8 10; animation:dash 12s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-360}}
+  .wp{position:absolute; transform:translate(-50%,-50%); text-align:center}
+  .wp img{width:84px; height:84px; border-radius:50%; object-fit:cover; box-shadow:0 10px 20px rgba(0,0,0,.2); border:3px solid #fff}
+  .wp p{margin:.35rem 0 0; font-weight:700; color:var(--teal-deep); font-size:.92rem}
+  
+  /* Map */
+  .map-embed{border-radius:18px; overflow:hidden; box-shadow:var(--shadow)}
+  .map-embed iframe{border:0; width:100%; height:420px}
+  
+  /* Combined CTA + Contact */
+  .cta-combined{background:linear-gradient(180deg,#fff,#f3fffe)}
+  .combined-grid{display:grid; grid-template-columns:1fr 1.05fr; gap:28px; align-items:start}
+  .cta-col .contact-list{list-style:none; padding:12px 0 0; margin:0; color:var(--muted)}
+  .cta-col .contact-list li{margin:6px 0}
+  
+  /* Forms (floating labels) */
+  .form{background:rgba(255,255,255,.8); backdrop-filter:blur(8px); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); border:1px solid #e6f1f2}
+  .field{position:relative; margin-bottom:16px}
+  .form input,.form select,.form textarea{
+    width:100%; border:1px solid #e2eeef; border-radius:12px; padding:14px 12px; font:inherit; color:var(--ink);
+    background:#fff; transition:border-color .25s ease, box-shadow .25s ease
+  }
+  .form input:focus,.form select:focus,.form textarea:focus{
+    outline:none; border-color:#87dce4; box-shadow:0 0 0 4px rgba(11,159,171,.15)
+  }
+  .form label{
+    position:absolute; top:14px; left:12px; font-size:.95rem; color:#6e8b8e; pointer-events:none; transition:.2s ease; background:#fff; padding:0 4px
+  }
+  .form input:focus + label,
+  .form input:not(:placeholder-shown) + label,
+  .form textarea:focus + label,
+  .form textarea:not(:placeholder-shown) + label,
+  .form select:focus + label{
+    top:-9px; left:10px; font-size:.78rem; color:var(--teal-deep)
+  }
+  
+  /* Ensure buttons never clip; good touch size */
+  .form button{display:inline-block; padding:12px 22px; border-radius:999px}
+  
+  /* Footer */
+  .site-footer{border-top:1px solid #e7f1f2; text-align:center; color:#5c7f82; padding:22px 0}
+  
+  /* Reveal on scroll */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease}
+  .reveal.in-view{opacity:1; transform:translateY(0)}
+  
+  /* Responsive */
+  @media (max-width:1080px){
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .search{grid-template-columns:1.5fr repeat(2,1fr) auto}
+  }
+  @media (max-width:860px){
+    nav{display:none}
+    .hamburger{display:block}
+    .hero-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .combined-grid{grid-template-columns:1fr}
+    .search{grid-template-columns:1fr 1fr; grid-auto-rows:auto}
+    .form button.full-mobile{width:100%}
+  }
+  @media (max-width:520px){
+    .cards{grid-template-columns:1fr}
+    .search{grid-template-columns:1fr}
+    .hero-copy h1{font-size:40px}
+  }
